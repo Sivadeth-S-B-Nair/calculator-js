@@ -1,0 +1,29 @@
+.container {
+  height: 100vh;
+}
+.calculator {
+  background-color: #000000;
+  color: white;
+}
+.btn {
+  width: 60px;
+  height: 60px;
+  font-size: 24px;
+  margin: 3px;
+  color: white;
+  border: none;
+}
+.btn:active {
+  border: 2px solid #fff !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background-color: black !important;
+}
+.btn:hover {
+  background-color: black;
+  border: none;
+  color: white;
+}
+.display {
+  font-size: 40px;
+}
